@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "createarchived:block/archive_controller",
+    "east": "createarchived:block/archive_controller",
+    "north": "createarchived:block/archive_controller",
+    "particle": "createarchived:block/archive_controller",
+    "south": "createarchived:block/archive_controller",
+    "up": "createarchived:block/archive_controller",
+    "west": "createarchived:block/archive_controller"
+  }
+}

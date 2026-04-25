@@ -1,0 +1,117 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "minecraft:nether_star"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "chance": 10.0,
+      "id": "createarchived:unstable_alloy"
+    },
+    {
+      "chance": 50.0,
+      "id": "minecraft:nether_star"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "createarchived:cracked_nether_star"
+        }
+      ],
+      "results": [
+        {
+          "id": "createarchived:cracked_nether_star"
+        }
+      ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "createarchived:cracked_nether_star"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 100,
+          "fluid": "minecraft:lava"
+        }
+      ],
+      "results": [
+        {
+          "id": "createarchived:cracked_nether_star"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createarchived:cracked_nether_star"
+        },
+        {
+          "item": "create:andesite_alloy"
+        }
+      ],
+      "results": [
+        {
+          "id": "createarchived:cracked_nether_star"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createarchived:cracked_nether_star"
+        },
+        {
+          "item": "create:andesite_alloy"
+        }
+      ],
+      "results": [
+        {
+          "id": "createarchived:cracked_nether_star"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createarchived:cracked_nether_star"
+        },
+        {
+          "item": "create:andesite_alloy"
+        }
+      ],
+      "results": [
+        {
+          "id": "createarchived:cracked_nether_star"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createarchived:cracked_nether_star"
+        },
+        {
+          "item": "create:precision_mechanism"
+        }
+      ],
+      "results": [
+        {
+          "id": "createarchived:cracked_nether_star"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "createarchived:cracked_nether_star"
+  }
+}

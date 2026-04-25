@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "createarchived:block/stockpile"
+    },
+    "facing=east": {
+      "model": "createarchived:block/stockpile",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "createarchived:block/stockpile",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "createarchived:block/stockpile",
+      "y": 270
+    }
+  }
+}

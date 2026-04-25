@@ -1,0 +1,128 @@
+{
+  "credit": "Made with Blockbench",
+  "loader": "neoforge:composite",
+  "parent": "block/block",
+  "texture_size": [32, 32],
+  "textures": {
+    "particle": "createarchived:block/archive_controller"
+  },
+  "children": {
+    "base": {
+      "render_type": "minecraft:cutout_mipped",
+      "textures": {
+        "0": "createarchived:block/archive_controller"
+      },
+      "elements": [
+        {
+          "name": "Upper Base",
+          "from": [1, 1, 1],
+          "to": [15, 4, 15],
+          "rotation": {"angle": 0, "axis": "y", "origin": [1, 2, 1]},
+          "faces": {
+            "north": {"uv": [0, 7, 7, 8.5], "texture": "#0"},
+            "east": {"uv": [0, 7, 7, 8.5], "texture": "#0"},
+            "south": {"uv": [0, 7, 7, 8.5], "texture": "#0"},
+            "west": {"uv": [0, 7, 7, 8.5], "texture": "#0", "cullface": "west"},
+            "up": {"uv": [7, 7, 0, 0], "texture": "#0"},
+            "down": {"uv": [7, 0, 0, 7], "texture": "#0"}
+          }
+        },
+        {
+          "from": [1, 0, 3],
+          "to": [3, 1, 15],
+          "rotation": {"angle": 0, "axis": "y", "origin": [1, 0, 15]},
+          "faces": {
+            "north": {"uv": [0, 0, 0, 0], "texture": "#0", "cullface": "north"},
+            "east": {"uv": [0, 8, 7, 8.5], "texture": "#0"},
+            "south": {"uv": [0, 8.5, 1, 9], "texture": "#0"},
+            "west": {"uv": [1, 8.5, 7, 9], "texture": "#0"},
+            "up": {"uv": [0, 0, 0, 0], "texture": "#0", "cullface": "up"},
+            "down": {"uv": [6, 0.5, 7, 6.5], "rotation": 180, "texture": "#0", "cullface": "up"}
+          }
+        },
+        {
+          "from": [1, 0, 1],
+          "to": [13, 1, 3],
+          "rotation": {"angle": 0, "axis": "y", "origin": [1, 0, 1]},
+          "faces": {
+            "north": {"uv": [1, 8.5, 7, 9], "texture": "#0"},
+            "east": {"uv": [0, 0, 0, 0], "texture": "#0"},
+            "south": {"uv": [0, 8.5, 6, 9], "texture": "#0"},
+            "west": {"uv": [0, 8.5, 1, 9], "texture": "#0"},
+            "up": {"uv": [0, 0, 0, 0], "texture": "#0"},
+            "down": {"uv": [1, 0, 7, 1], "rotation": 180, "texture": "#0"}
+          }
+        },
+        {
+          "from": [13, 0, 1],
+          "to": [15, 1, 13],
+          "rotation": {"angle": 0, "axis": "y", "origin": [15, 0, 1]},
+          "faces": {
+            "north": {"uv": [0, 8.5, 1, 9], "texture": "#0"},
+            "east": {"uv": [1, 8.5, 7, 9], "texture": "#0"},
+            "south": {"uv": [0, 0, 0, 0], "texture": "#0"},
+            "west": {"uv": [0, 6.5, 6, 7], "texture": "#0"},
+            "up": {"uv": [0, 0, 0, 0], "rotation": 90, "texture": "#0"},
+            "down": {"uv": [0, 0, 1, 6], "rotation": 180, "texture": "#0"}
+          }
+        },
+        {
+          "from": [3, 0, 13],
+          "to": [15, 1, 15],
+          "rotation": {"angle": 0, "axis": "y", "origin": [15, 0, 15]},
+          "faces": {
+            "north": {"uv": [0, 8.5, 6, 9], "texture": "#0"},
+            "east": {"uv": [0, 8.5, 1, 9], "texture": "#0"},
+            "south": {"uv": [1, 8.5, 7, 9], "texture": "#0"},
+            "west": {"uv": [0, 0, 0, 0], "texture": "#0"},
+            "up": {"uv": [0, 0, 0, 0], "rotation": 180, "texture": "#0"},
+            "down": {"uv": [0, 8, 6, 9], "rotation": 180, "texture": "#0"}
+          }
+        },
+        {
+          "name": "Vault",
+          "from": [4, 6, 4],
+          "to": [12, 14, 12],
+          "rotation": {"angle": 22.5, "axis": "y", "origin": [8, 10, 8]},
+          "faces": {
+            "north": {"uv": [3, 9, 7, 13], "rotation": 180, "texture": "#0"},
+            "east": {"uv": [3, 9, 7, 13], "texture": "#0"},
+            "south": {"uv": [3, 9, 7, 13], "rotation": 180, "texture": "#0"},
+            "west": {"uv": [3, 9, 7, 13], "texture": "#0"},
+            "up": {"uv": [11, 6, 15, 10], "texture": "#0"},
+            "down": {"uv": [7, 6, 11, 10], "texture": "#0"}
+          }
+        }
+      ]
+    },
+    "glass": {
+      "render_type": "minecraft:translucent",
+      "textures": {
+        "0": "createarchived:block/archive_controller"
+      },
+      "elements": [
+        {
+          "name": "Glass",
+          "from": [2, 4, 2],
+          "to": [14, 16, 14],
+          "rotation": {"angle": 0, "axis": "y", "origin": [7, 4, 7]},
+          "faces": {
+            "north": {"uv": [7, 0, 13, 6], "texture": "#0"},
+            "east": {"uv": [7, 0, 13, 6], "texture": "#0"},
+            "south": {"uv": [7, 0, 13, 6], "texture": "#0"},
+            "west": {"uv": [7, 0, 13, 6], "texture": "#0"},
+            "up": {"uv": [13, 6, 7, 0], "texture": "#0"},
+            "down": {"uv": [13, 0, 7, 6], "texture": "#0"}
+          }
+        }
+      ]
+    }
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [75, 45, 0],
+      "translation": [0, 2.5, 0],
+      "scale": [0.375, 0.375, 0.375]
+    }
+  }
+}

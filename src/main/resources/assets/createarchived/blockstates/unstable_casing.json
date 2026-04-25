@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "createarchived:block/unstable_casing"
+    }
+  }
+}

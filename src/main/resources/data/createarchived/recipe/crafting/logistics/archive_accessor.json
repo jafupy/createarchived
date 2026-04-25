@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "createarchived:network_uplink"
+    },
+    {
+      "item": "create:stock_ticker"
+    },
+    {
+      "item": "create:transmitter"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "createarchived:accessor"
+  }
+}

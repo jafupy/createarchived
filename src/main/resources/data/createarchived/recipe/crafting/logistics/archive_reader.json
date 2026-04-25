@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "createarchived:unstable_casing"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "S": {
+      "item": "create:stock_link"
+    },
+    "U": {
+      "item": "createarchived:unstable_alloy"
+    },
+    "V": {
+      "item": "create:item_vault"
+    }
+  },
+  "pattern": [
+    "UGU",
+    "SCS",
+    "UVU"
+  ],
+  "result": {
+    "count": 1,
+    "id": "createarchived:archive_reader"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "createarchived:block/network_uplink" }
+  }
+}

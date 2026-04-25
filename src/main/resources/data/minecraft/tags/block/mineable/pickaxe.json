@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "createarchived:archive_reader",
+    "createarchived:archive_gauge",
+    "createarchived:stockpile",
+    "createarchived:unstable_alloy_block",
+    "createarchived:unstable_casing"
+  ]
+}

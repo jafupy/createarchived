@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "createarchived:unstable_casing"
+    },
+    "E": {
+      "item": "create:electron_tube"
+    },
+    "F": {
+      "item": "create:factory_gauge"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "U": {
+      "item": "createarchived:unstable_alloy"
+    }
+  },
+  "pattern": [
+    "UGU",
+    "EFE",
+    "UCU"
+  ],
+  "result": {
+    "count": 1,
+    "id": "createarchived:archive_gauge"
+  }
+}

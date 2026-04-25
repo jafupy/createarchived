@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "createarchived:block/archive_reader"
+    }
+  }
+}
